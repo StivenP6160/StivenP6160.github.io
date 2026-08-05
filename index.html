@@ -18,9 +18,9 @@
   <div class="wrap header-inner">
     <span class="logo">JOHN<span class="cursor">_</span></span>
     <nav>
+      <a href="#sobre-mi">sobre mí</a>
       <a href="#proyectos">proyectos</a>
       <a href="#skills">skills</a>
-      <a href="#sobre-mi">sobre mí</a>
       <a href="#contacto">contacto</a>
     </nav>
   </div>
@@ -30,9 +30,8 @@
 
   <!-- HERO -->
   <section class="hero wrap">
-    <p class="eyebrow">// gameplay_programmer.cs</p>
-    <h1>Hola, soy John.<br>Programo los sistemas que hacen<br>que un juego <span class="accent">se sienta bien</span>.</h1>
-    <p class="hero-sub">Programador enfocado en <strong>Unity &amp; C#</strong>, construyendo hacia roguelikes y metroidvanias. Actualmente en el bootcamp Junior Unity Developer de Generation Colombia — Medellín, Colombia.</p>
+    <p class="eyebrow">// gameplay_programmer.cs . level_design.cs</p>
+    <h1>Hola, soy John.<br>Programo sistemas y diseño niveles<br>que hacen que un juego <span class="accent">se sienta bien</span>.</h1>    <p class="hero-sub">Gameplay Programmer / Level Design, con <strong>Unity &amp; C#</strong> — construyendo hacia roguelikes y metroidvanias. Actualmente en el bootcamp Unity Developer de Generation Colombia — Medellín, Colombia.</p>      
     <div class="hero-actions">
       <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
       <a href="#contacto" class="btn btn-ghost">Contacto</a>
@@ -44,9 +43,19 @@
     </div>
   </section>
 
+  <!-- SOBRE MI -->
+  <section id="sobre-mi" class="section wrap">
+    <h2 class="section-title"><span class="tag">01</span> Sobre mí</h2>
+    <div class="about-content">
+      <p>Soy John. Llegué al desarrollo de videojuegos por un camino distinto: empecé en ingeniería biomédica, después pasé por desarrollo de software (Node.js, React, MySQL), y en el camino descubrí que lo que realmente quería era programar sistemas de gameplay.</p>
+      <p>Los roguelikes y metroidvanias son lo que más me atrae — me engancha el reto de diseñar sistemas que se sientan bien de jugar y mundos que recompensan la exploración, esa sensación de descubrir algo nuevo cada vez que vuelves a un lugar que ya conocías. También me atrapa la dificultad que suelen tener y sus diseños procedurales, esa variabilidad que hace que cada partida se sienta distinta.</p>
+      <p>Ahora mismo estoy cursando el bootcamp de Generation Colombia, con la mira puesta en un rol como Gameplay Programmer y Level Design en un estudio de videojuegos.</p>
+    </div>
+  </section>
+
   <!-- PROYECTOS -->
   <section id="proyectos" class="section wrap">
-    <h2 class="section-title"><span class="tag">01</span> Proyectos destacados</h2>
+    <h2 class="section-title"><span class="tag">02</span> Proyectos destacados</h2>
     <p class="section-sub">Cada tarjeta es un save file: el sistema que construí, no solo el resultado.</p>
 
     <div class="project-grid">
@@ -73,40 +82,19 @@
 
       <article class="project-card">
         <div class="card-media">
-          <img src="assets/project-placeholder-2.svg" alt="Gameplay del juego de globos">
-          <span class="card-rarity">PHYS</span>
+          <img src="assets/deepception.gif" alt="Gameplay de Deepception">
+          <span class="card-rarity">LVL</span>
         </div>
         <div class="card-body">
-          <h3>Nombre del Juego de Globos</h3>
-          <p class="card-desc">Descripción corta de una línea: la mecánica principal y qué lo hace distinto.</p>
+          <h3>Deepception</h3>
+          <p class="card-desc">Proyecto en equipo — Game Jam, tema "deeper and deeper" (1 día). El jugador desciende en el ascensor de un edificio recolectando objetos piso a piso, sin saber que en realidad son pertenencias de otros inquilinos.</p>
           <ul class="card-stats">
-            <li><span>SISTEMA</span> Física de proyectiles con Rigidbody</li>
-            <li><span>SISTEMA</span> Detección de colisiones y triggers</li>
-            <li><span>SISTEMA</span> Feedback visual y sonoro en impactos</li>
+            <li><span>ROL</span> Level Design</li>
+            <li><span>DISEÑO</span> Diseñé el nivel final del juego</li>
           </ul>
           <div class="card-links">
-            <a href="#" class="link-play">▶ Jugar en Itch.io</a>
-            <a href="#" class="link-code">⌥ Ver código</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <div class="card-media">
-          <img src="assets/project-placeholder-3.svg" alt="Gameplay de la ameba sigilosa">
-          <span class="card-rarity">AI</span>
-        </div>
-        <div class="card-body">
-          <h3>La Ameba Sigilosa</h3>
-          <p class="card-desc">Descripción corta de una línea: la mecánica principal y qué lo hace distinto.</p>
-          <ul class="card-stats">
-            <li><span>SISTEMA</span> State Machine para patrulla / alerta / persecución</li>
-            <li><span>SISTEMA</span> Detección por campo de visión</li>
-            <li><span>SISTEMA</span> Audio ambiental (Freesound / Zapsplat)</li>
-          </ul>
-          <div class="card-links">
-            <a href="#" class="link-play">▶ Jugar en Itch.io</a>
-            <a href="#" class="link-code">⌥ Ver código</a>
+            <a href="https://ferxha.itch.io/deepception" class="link-play" target="_blank" rel="noopener">▶ Jugar en Itch.io</a>
+            <a href="https://github.com/Ferxha/DemenciaProfunda" class="link-code" target="_blank" rel="noopener">⌥ Ver código</a>
           </div>
         </div>
       </article>
@@ -116,7 +104,7 @@
 
   <!-- SKILLS -->
   <section id="skills" class="section wrap">
-    <h2 class="section-title"><span class="tag">02</span> Skills técnicos</h2>
+    <h2 class="section-title"><span class="tag">03</span> Skills técnicos</h2>
     <div class="skills-grid">
       <div class="skill-block">
         <h4>Motor &amp; Lenguaje</h4>
@@ -154,14 +142,6 @@
     </div>
   </section>
 
-  <!-- SOBRE MI -->
-  <section id="sobre-mi" class="section wrap">
-    <h2 class="section-title"><span class="tag">03</span> Sobre mí</h2>
-    <div class="about-content">
-      <p>Llegué al desarrollo de videojuegos después de un camino distinto: empecé en ingeniería biomédica, luego pasé por desarrollo de software (Node.js, React, MySQL), y hoy estoy enfocado en programación de gameplay en Unity y C#.</p>
-      <p>Me atraen los roguelikes y metroidvanias — el reto de diseñar sistemas que se sientan bien de jugar y mundos que recompensan la exploración. Estoy cursando el bootcamp Junior Unity Developer de Generation Colombia, un programa intensivo de 14 semanas, con la mira puesta en un rol como programador en un estudio de videojuegos.</p>
-    </div>
-  </section>
 
   <!-- CONTACTO -->
   <!-- CONTACTO -->

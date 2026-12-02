@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>John — Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+<link rel="stylesheet" href="style-v2.css">
+</head>
+<body>
+
+<div class="scanline"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <span class="logo">JOHN<span class="cursor">_</span></span>
+    <nav>
+      <a href="#sobre-mi">sobre mí</a>
+      <a href="#proyectos">proyectos</a>
+      <a href="#skills">skills</a>
+      <a href="#contacto">contacto</a>
+      <a href="index.html">videojuegos →</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <p class="eyebrow">// software_developer.js</p>
+    <h1>Hola, soy John.<br>Desarrollador de software.<br>Construyo apps web con <span class="accent">Node.js y React</span>.</h1>
+    <div class="hero-actions">
+      <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+      <a href="#contacto" class="btn btn-ghost">Contacto</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-label">STACK</span><span class="stat-value">Node.js · React</span></div>
+      <div class="stat"><span class="stat-label">DB</span><span class="stat-value">PostgreSQL · MySQL</span></div>
+      <div class="stat"><span class="stat-label">STATUS</span><span class="stat-value stat-live">open to work</span></div>
+    </div>
+  </section>
+
+  <!-- SOBRE MI -->
+  <section id="sobre-mi" class="section wrap">
+    <h2 class="section-title"><span class="tag">01</span> Sobre mí</h2>
+    <div class="about-content">
+      <p>Soy Ingeniero Biomédico y Tecnólogo en Análisis y Desarrollo de Software. Empecé dando mantenimiento a equipos de infusión en hospitales con Baxter, y después pasé a desarrollo de software en la Fábrica de Licores y Alcoholes de Antioquia (FLA).</p>
+      <p>En FLA desarrollé aplicaciones web para gestionar inventario y activos con Node.js, React y MySQL. La app de inventario bajó el inventario semestral de 8 a 2 semanas.</p>
+      <p>Por mi cuenta construí el TCG Tracker, una app web para llevar el historial de mis partidas de Pokémon TCG, con login, base de datos en la nube y despliegue en internet. También hago videojuegos con Unity y C#; esa versión del portafolio la ves <a href="index.html" style="color: var(--teal); text-decoration: underline;">aquí</a>.</p>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" class="section wrap">
+    <h2 class="section-title"><span class="tag">02</span> Proyectos destacados</h2>
+    <p class="section-sub">Una app que construí de principio a fin.</p>
+
+    <div class="project-grid">
+
+      <article class="project-card">
+        <div class="card-media">
+          <img src="assets/pokemon-tracker.png" alt="Pantalla de estadísticas del TCG Tracker">
+          <span class="card-rarity">WEB</span>
+        </div>
+        <div class="card-body">
+          <h3>Pokémon Tracker</h3>
+          <p class="card-desc">App web para llevar la trazabilidad de mis partidas de Pokémon TCG: winrate general, yendo primero o segundo, y por matchup. Cada usuario tiene su propio historial con login.</p>
+          <ul class="card-stats">
+            <li><span>STACK</span> Node.js, React y PostgreSQL</li>
+            <li><span>API</span> Integración con Limitless TCG para listar los decks del formato y sus íconos</li>
+            <li><span>DEPLOY</span> Docker, Render (app) y Neon (base de datos)</li>
+            <li><span>NOTA</span> La primera carga puede tardar hasta un minuto (servidor gratuito)</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://pokemon-tracker-l6z8.onrender.com/" class="link-play" target="_blank" rel="noopener">▶ Ver app en vivo</a>
+            <a href="https://github.com/StivenP6160/pokemon-tracker" class="link-code" target="_blank" rel="noopener">⌥ Ver código</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- <article class="project-card">
+        <div class="card-body">
+          <h3>Gestión de inventario y activos</h3>
+          <p class="card-desc">Aplicaciones web internas para la Fábrica de Licores y Alcoholes de Antioquia (FLA), desarrolladas durante mi trabajo como desarrollador de software (enero a junio de 2025).</p>
+          <ul class="card-stats">
+            <li><span>STACK</span> Node.js, React y MySQL</li>
+            <li><span>RESULTADO</span> El inventario semestral pasó de 8 semanas a 2</li>
+          </ul>
+        </div>
+      </article> -->
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section wrap">
+    <h2 class="section-title"><span class="tag">03</span> Skills técnicos</h2>
+    <div class="skills-grid">
+      <div class="skill-block">
+        <h4>Backend</h4>
+        <div class="pills">
+          <span class="pill">Node.js</span>
+          <span class="pill">JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <h4>Frontend</h4>
+        <div class="pills">
+          <span class="pill">React</span>
+          <span class="pill">HTML</span>
+          <span class="pill">CSS</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <h4>Bases de datos</h4>
+        <div class="pills">
+          <span class="pill">PostgreSQL</span>
+          <span class="pill">MySQL</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <h4>Herramientas</h4>
+        <div class="pills">
+          <span class="pill">Git</span>
+          <span class="pill">GitHub</span>
+          <span class="pill">Docker</span>
+          <span class="pill">Render</span>
+          <span class="pill">Neon</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <h4>Videojuegos</h4>
+        <div class="pills">
+          <span class="pill">Unity</span>
+          <span class="pill">C#</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section wrap contact-section">
+    <h2 class="section-title"><span class="tag">04</span> Contacto</h2>
+    <p class="section-sub">¿Hablamos? Estas son las formas de encontrarme.</p>
+    <div class="contact-links">
+      <a href="mailto:patinoestiven@gmail.com" class="btn btn-primary btn-icon">
+        <span class="material-symbols-outlined">mail</span>
+        Email
+      </a>
+      <a href="https://www.linkedin.com/in/j-stiven-patino-canola-unity-csharp" class="btn btn-ghost btn-icon" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.5h4.5V23H.24V8.5zM8.24 8.5h4.32v1.98h.06c.6-1.14 2.07-2.34 4.26-2.34 4.56 0 5.4 3 5.4 6.9V23h-4.5v-6.9c0-1.65-.03-3.78-2.3-3.78-2.3 0-2.66 1.8-2.66 3.66V23h-4.5V8.5z"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://github.com/StivenP6160" class="btn btn-ghost btn-icon" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.89-.01 3.29 0 .32.22.7.83.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        GitHub
+      </a>
+      <a href="#" class="btn btn-ghost btn-icon">
+        <span class="material-symbols-outlined">download</span>
+        Descargar CV
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 John — hecho con HTML, CSS y JS puro.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
